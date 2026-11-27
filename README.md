@@ -85,3 +85,5 @@ Mailboxes               | `src/mmio.zig`
     pages of a file at a time by simply accessing memory normally.
 - User-space optimization of memory? Compression, paging, etc.
 - ECS smthn or other
+- virtualization & hypervisor stuff
+- multi-core support
